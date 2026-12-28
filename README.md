@@ -10,9 +10,9 @@ Many teams now use AI models to automatically grade responses, rank outputs, or 
 | **Models & Scale** | Open-weight reasoning models (`GPT-oss-20b` vs. `GPT-oss-120b`) across **330,000+ model evaluations** on GPU clusters |
 | **Core Question** | How much bias disappears when we increase thinking effort vs. choosing a larger model — and at what compute cost? |
 
-![Full 3×4 CALM 12-bias matrix across GPT-oss-20b and GPT-oss-120b](assets/bias_grid.png)
+![Full 3×4 CALM 12-bias matrix comparing GPT-oss-20b and Qwen3.8-FP8-27b](assets/bias_grid.png)
 
-*Full 3×4 CALM 12-bias matrix (mirroring Figure 4 of [arXiv:2410.02736](https://arxiv.org/abs/2410.02736)) across `GPT-oss-20b` and `GPT-oss-120b` at `low`, `medium`, and `high` thinking levels (98K evaluations).*
+*Full 3×4 CALM 12-bias matrix comparing `GPT-oss-20b` (`low` → `high`) and `Qwen3.8-FP8-27b` (`none` → `xhigh`) across thinking effort tiers (111K evaluations).*
 
 ---
 
